@@ -15,29 +15,34 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Generate GitHub profile metrics
+      - name: Generate profile dashboard
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: miguelmt00
+          filename: github-metrics.svg
           template: classic
           base: header, activity, community, repositories
           config_timezone: America/Sao_Paulo
+          config_display: large
+          config_order: base.header, isocalendar, habits, lines, languages, topics, followup, repositories
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
-          plugin_languages: yes
-          plugin_languages_sections: most-used
-          plugin_languages_limit: 8
-          plugin_languages_threshold: 0%
           plugin_habits: yes
           plugin_habits_days: 14
           plugin_habits_from: 300
           plugin_habits_charts: yes
-          plugin_activity: yes
-          plugin_activity_limit: 5
+          plugin_lines: yes
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 8
+          plugin_languages_threshold: 0%
           plugin_topics: yes
           plugin_topics_mode: icons
+          plugin_topics_limit: 0
+          plugin_followup: yes
           plugin_repositories: yes
           plugin_repositories_pinned: 4
-          plugin_achievements: yes
-          plugin_achievements_display: compact
+          plugin_activity: yes
+          plugin_activity_limit: 5
