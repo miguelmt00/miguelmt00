@@ -1,3 +1,5 @@
+## GitHub Metrics
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/miguelmt00/miguelmt00/main/github-metrics.svg" alt="Painel de métricas do GitHub de Miguel Lucas" width="100%" />
