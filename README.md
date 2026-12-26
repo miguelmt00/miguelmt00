@@ -1,24 +1,10 @@
 <div align="center">
 
-# Olá, eu sou Miguel Lucas 👋
+# Olá, eu sou Miguel Lucas
 
 **Desenvolvimento • Tecnologia • Projetos**
 
 </div>
-
-<table>
-<tr>
-<td width="26%" valign="top" align="center">
-
-
-### Miguel Lucas
-
-[@miguelmt00](https://github.com/miguelmt00)
-
-[Repositórios](https://github.com/miguelmt00?tab=repositories) · [Favoritos](https://github.com/miguelmt00?tab=stars)
-
-</td>
-<td width="74%" valign="top">
 
 ## Olá! Seja bem-vindo ao meu perfil.
 
@@ -46,9 +32,6 @@ Sou entusiasta de tecnologia e desenvolvimento, gosto de aprender construindo pr
 </tr>
 </table>
 
-</td>
-</tr>
-</table>
 
 ---
 
