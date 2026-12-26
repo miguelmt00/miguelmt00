@@ -15,18 +15,18 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Generate profile information
+      - name: Generate recent activity and community statistics
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: miguelmt00
-          filename: metrics-profile.svg
+          filename: metrics-activity.svg
           template: classic
-          base: header, activity, community
+          base: activity, community
           config_display: regular
           config_timezone: America/Sao_Paulo
-          config_order: base.header, base.activity, base.community
+          config_order: base.activity, base.community
           output_action: commit
 
       - name: Generate isometric contribution calendar
