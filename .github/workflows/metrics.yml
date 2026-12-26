@@ -26,7 +26,7 @@ jobs:
           base: header, community
           config_display: regular
           config_timezone: America/Sao_Paulo
-          output_action: none
+          output_action: commit
 
       - name: Generate isometric contribution calendar
         uses: lowlighter/metrics@latest
@@ -41,7 +41,7 @@ jobs:
           config_timezone: America/Sao_Paulo
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
-          output_action: none
+          output_action: commit
 
       - name: Generate coding activity charts
         uses: lowlighter/metrics@latest
@@ -58,7 +58,7 @@ jobs:
           plugin_habits_days: 14
           plugin_habits_from: 300
           plugin_habits_charts: yes
-          output_action: none
+          output_action: commit
 
       - name: Generate language activity
         uses: lowlighter/metrics@latest
@@ -74,7 +74,7 @@ jobs:
           plugin_languages_sections: most-used
           plugin_languages_limit: 8
           plugin_languages_threshold: 0%
-          output_action: none
+          output_action: commit
 
       - name: Generate technology topics and commit all panels
         uses: lowlighter/metrics@latest
