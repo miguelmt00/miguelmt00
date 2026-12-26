@@ -10,7 +10,6 @@
 <tr>
 <td width="26%" valign="top" align="center">
 
-<img src="https://avatars.githubusercontent.com/u/210618513?v=4" width="150" alt="Foto de perfil de Miguel Lucas" />
 
 ### Miguel Lucas
 
