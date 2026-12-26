@@ -18,7 +18,7 @@ jobs:
       - name: Generate profile dashboard
         uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: miguelmt00
           filename: github-metrics.svg
