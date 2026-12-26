@@ -23,9 +23,10 @@ jobs:
           user: miguelmt00
           filename: metrics-profile.svg
           template: classic
-          base: header, community
+          base: header, activity, community
           config_display: regular
           config_timezone: America/Sao_Paulo
+          config_order: base.header, base.activity, base.community
           output_action: commit
 
       - name: Generate isometric contribution calendar
