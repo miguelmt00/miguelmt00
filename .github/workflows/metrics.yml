@@ -16,7 +16,7 @@ jobs:
       contents: write
     steps:
       - name: Generate profile dashboard
-        uses: lowlighter/metrics@1e49d0b932b624dd7762147e35ccc137eda09f1
+        uses: ShawnXxy/metrics@1e49d0b932b624dd7762147e35ccc137eda09f1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
