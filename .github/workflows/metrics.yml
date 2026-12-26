@@ -23,11 +23,11 @@ jobs:
           user: miguelmt00
           filename: github-metrics.svg
           template: classic
-          base: header, activity, community, repositories
+          base: header, activity, community
           repositories_affiliations: ""
           config_timezone: America/Sao_Paulo
           config_display: columns
-          config_order: base.header, isocalendar, languages, topics, base.activity+community, base.repositories
+          config_order: base.header, isocalendar, base.activity+community
           extras_css: |
             svg {
               background-color: #0d1117;
@@ -38,12 +38,3 @@ jobs:
             }
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
-          plugin_languages: yes
-          plugin_languages_sections: most-used
-          plugin_languages_limit: 8
-          plugin_languages_threshold: 0%
-          plugin_topics: yes
-          plugin_topics_mode: mastered
-          plugin_topics_limit: 15
-          plugin_repositories: yes
-          plugin_repositories_pinned: 4
